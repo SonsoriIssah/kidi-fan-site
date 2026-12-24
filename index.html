@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KiDi: Step Inside</title>
+<meta name="description" content="Step through KiDi's shades into a 3D gallery of his records. Six small worlds, 50 songs and one red pickup. An unofficial fan site.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#c3d8e0">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://is1-ssl.mzstatic.com" crossorigin>
+<link rel="preconnect" href="https://audio-ssl.itunes.apple.com" crossorigin>
+  <script type="module" crossorigin src="./assets/index-CxKA817M.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-tYIpH-p4.css">
+</head>
+<body data-room="home">
+<a class="skip" href="#records">Skip to the records</a>
+
+<div class="photo" id="photo" aria-hidden="true">
+  <div class="photo-in"><div class="photo-mask"><img id="portrait" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Kidi_at_3_Music_Awards_22_44.jpg/1280px-Kidi_at_3_Music_Awards_22_44.jpg" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Kidi_at_3_Music_Awards_22_44.jpg/960px-Kidi_at_3_Music_Awards_22_44.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Kidi_at_3_Music_Awards_22_44.jpg/1280px-Kidi_at_3_Music_Awards_22_44.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Kidi_at_3_Music_Awards_22_44.jpg/1920px-Kidi_at_3_Music_Awards_22_44.jpg 1920w" sizes="(max-width: 900px) and (max-aspect-ratio: 9/10) max(108vw, 70vh), max(min(62vw, 104vh), 68vh)" width="1920" height="2880" alt="" fetchpriority="high"></div></div>
+</div>
+<div class="backdrop" id="backdrop" aria-hidden="true"><i></i><i></i></div>
+<canvas id="world" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="status" href="#record/where-do-we-go"><img id="status-art" alt="" width="44" height="44"><span><b>Where Do We Go From Here</b>The new album, out now</span></a>
+  <a class="mark" href="#home" aria-label="KiDi, back to the start">KiDi</a>
+  <a class="back" href="#records"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg><span>All records</span></a>
+  <nav class="switch" aria-label="Gallery"><a href="#records">Records</a><a href="#singles">Singles</a></nav>
+  <button class="menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-label="Open the menu"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+  <section id="home" class="room on" tabindex="-1" aria-label="KiDi">
+    <h1 class="name" id="name"><span>KiDi</span></h1>
+    <div class="home-copy">
+      <p>Five records, fifty songs and one red pickup.</p>
+      <div class="acts">
+        <a class="btn" href="#records">Step inside</a>
+        <button class="btn line" id="play-album" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Play the album</span></button>
+      </div>
+    </div>
+    <ul class="social" id="social" aria-label="Follow KiDi"></ul>
+    <div class="road" id="road" aria-hidden="true"><i></i></div>
+    <footer class="home-foot">
+      <p>Unofficial fan site. Photo by <a href="https://commons.wikimedia.org/wiki/File:Kidi_at_3_Music_Awards_22_44.jpg">Owula kpakpo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, with backdrop logos hidden.</p>
+      <ul class="links"></ul>
+    </footer>
+  </section>
+
+  <section id="gallery" class="room" tabindex="-1" aria-labelledby="gallery-h">
+    <h2 id="gallery-h" class="sr">Records</h2>
+    <div class="stage" id="stage" role="group" aria-roledescription="carousel" aria-labelledby="gallery-h"></div>
+    <div class="g-foot">
+      <button class="round" id="g-prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="g-info" id="g-info" aria-live="polite"></div>
+      <div class="g-acts" id="g-acts"></div>
+      <button class="round" id="g-next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section id="inside" class="room" tabindex="-1" aria-label="Inside a record">
+    <div class="panels" id="panels"></div>
+    <nav class="route" id="route" aria-label="Stops on the road"></nav>
+    <nav class="ways" aria-label="Drive on">
+      <a class="round" id="way-prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a>
+      <a class="way" id="way-next"><span><small>Drive to</small><b></b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
+    </nav>
+  </section>
+
+  <section id="story" class="room" tabindex="-1" aria-labelledby="story-h">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Kidi_at_3_Music_Awards_22_41.jpg/960px-Kidi_at_3_Music_Awards_22_41.jpg" width="960" height="1440" loading="lazy" alt="KiDi at the 2022 3Music Awards, in dark sunglasses and a gold and charcoal dinner jacket, looking to the side.">
+      <figcaption>KiDi at the 3Music Awards, 2022. Photo by <a href="https://commons.wikimedia.org/wiki/File:Kidi_at_3_Music_Awards_22_41.jpg">Owula kpakpo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
+    </figure>
+    <div class="story-text">
+      <h2 id="story-h">From Moonlight Café to Artiste of the Year</h2>
+      <p>Dennis Nana Dwamena was studying economics and information studies at the University of Ghana when he started singing at Moonlight Café, the campus nights for artists nobody had heard of yet. In 2015 he won MTN Hitmaker and signed with Lynx Entertainment.</p>
+      <p>He wrote, arranged and produced Say You Love Me himself. It came out in April 2017. Odo followed in July, then a remix with Mayorkun and Davido, and the original took his first Ghana Music Award.</p>
+      <p>Sugar arrived as an album and a film. Blue came a year later, and The Golden Boy a year after that. On 7 May 2022 he won five Ghana Music Awards in one night. The next morning he asked himself the question that became his third album.</p>
+      <h3>Awards</h3>
+      <dl id="awards"></dl>
+    </div>
+  </section>
+</main>
+
+<div class="veil" id="veil" aria-hidden="true"></div>
+
+<div class="radio" id="radio" role="region" aria-label="Car radio, music player">
+  <div class="knob" id="vol" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><i></i></div>
+  <div class="keys">
+    <button type="button" id="prev" aria-label="Previous song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 5.5v13L9 12zM6 5.5h2v13H6z"/></svg></button>
+    <button type="button" id="toggle" class="main" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7.5 4.5v15L20 12z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    <button type="button" id="next" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5v13L15 12zM16 5.5h2v13h-2z"/></svg></button>
+  </div>
+  <div class="lcd">
+    <canvas id="spectrum" aria-hidden="true"></canvas>
+    <div class="lcd-text"><div class="lcd-title"><span id="now-title"></span></div><div class="lcd-sub" id="now-sub"></div></div>
+    <div class="lcd-time" id="now-time">0:00</div>
+    <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Position in the preview">
+  </div>
+  <a class="full" id="now-link" target="_blank" rel="noopener"><img id="now-art" alt="" width="52" height="52"><span>Full song</span></a>
+</div>
+<div class="sr" id="live-region" aria-live="polite"></div>
+
+<dialog id="menu" aria-label="Menu">
+  <button class="menu-btn shut" id="menu-shut" type="button" aria-label="Close the menu"><i></i><i></i></button>
+  <nav aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#records">Records</a>
+    <a href="#singles">Singles</a>
+    <a href="#live">Live in Accra</a>
+    <a href="#story">Story</a>
+  </nav>
+  <div class="menu-side">
+    <h3>Hear the full songs</h3>
+    <ul class="out" id="out"></ul>
+    <h3>Follow KiDi</h3>
+    <ul class="out" id="follow"></ul>
+    <p>This is an unofficial fan site, not run by KiDi or his label. Song previews and cover art come from Apple Music and belong to their owners.</p>
+  </div>
+</dialog>
+<noscript><p class="noscript">This site needs JavaScript for the 3D gallery and the player. You can hear KiDi on <a href="https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V">Spotify</a> or <a href="https://music.apple.com/us/artist/kidi/1158209017">Apple Music</a>.</p></noscript>
+</body>
+</html>
